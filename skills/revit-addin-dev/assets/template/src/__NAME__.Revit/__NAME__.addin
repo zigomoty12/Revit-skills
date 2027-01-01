@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RevitAddIns>
+  <AddIn Type="Application">
+    <Name>__NAME__</Name>
+    <Assembly>__NAME__\__NAME__.Revit.dll</Assembly>
+    <AddInId>__GUID__</AddInId>
+    <FullClassName>__NAME__.Revit.App</FullClassName>
+    <VendorId>__VENDOR__</VendorId>
+    <VendorDescription>__NAME__</VendorDescription>
+  </AddIn>
+</RevitAddIns>

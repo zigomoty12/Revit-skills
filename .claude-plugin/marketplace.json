@@ -1,0 +1,11 @@
+{
+  "name": "revit-skills",
+  "owner": { "name": "zigomoty12" },
+  "plugins": [
+    {
+      "name": "revit-skills",
+      "source": "./",
+      "description": "Скиллы для работы в Autodesk Revit: скрипты Dynamo, обвязка труб и семейства, плагины на C#"
+    }
+  ]
+}

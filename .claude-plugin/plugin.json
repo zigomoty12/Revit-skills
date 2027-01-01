@@ -1,0 +1,5 @@
+{
+  "name": "revit-skills",
+  "version": "0.2.0",
+  "description": "Скиллы для работы в Autodesk Revit: скрипты Dynamo, обвязка труб и семейства, плагины на C#"
+}
